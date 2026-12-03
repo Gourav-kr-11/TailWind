@@ -1,0 +1,6 @@
+{
+  "tailwindCSS.experimental.configFile": "src/input.css",
+  "editor.quickSuggestions": {
+    "strings": "on"
+  }
+}
